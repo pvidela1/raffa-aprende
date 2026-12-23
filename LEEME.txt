@@ -1,0 +1,10 @@
+Raffa aprende - version instalable (no necesita cuenta de Claude)
+
+Subir TODOS estos archivos (sueltos, sin carpeta) a un repositorio publico de GitHub
+y activar GitHub Pages (Settings > Pages > rama main, carpeta / root).
+
+Archivos: index.html, manifest.json, sw.js, andika-regular.woff, andika-bold.woff,
+playwrite-cl.woff2, icon-192.png, icon-512.png, icon-180.png
+
+Para una version nueva: reemplazar index.html y subir el numero de CACHE en sw.js (raffa-v3 -> raffa-v4).
+El avance de Raffa se guarda solo en la tablet; nada se sube a internet.
